@@ -17,7 +17,7 @@ Whole-gland (CG ∪ PZ) Dice is **0.833**, with mean HD95 of 4.7 mm and ASSD of 
 ## Repository layout
 
 ```
-bmc_unet_v2.ipynb            the notebook (runs on Colab or locally); its outputs are saved in results/
+bmc_unet_v2.ipynb            executed notebook (Colab, Tesla T4) with training log, tables and plots
 requirements.txt
 results/
   summary.json               headline metrics + run info
