@@ -1,0 +1,57 @@
+{
+  "split": {
+    "train": 20,
+    "val": 5,
+    "test": 5,
+    "test_cases": [
+      "Case08",
+      "Case23",
+      "Case00",
+      "Case03",
+      "Case20"
+    ]
+  },
+  "epochs": 150,
+  "best_epoch": 108,
+  "best_val_mean_dice": 0.6628,
+  "train_minutes": 21.5,
+  "device": "cuda",
+  "test_tta_lcc": {
+    "CG": {
+      "Dice": 0.7061,
+      "IoU": 0.5528,
+      "HD95_mm": 5.2284,
+      "ASSD_mm": 1.7197,
+      "Precision": 0.7448,
+      "Sensitivity": 0.712,
+      "Specificity": 0.9983,
+      "Vol_rel_err_%": 5.4545
+    },
+    "PZ": {
+      "Dice": 0.7989,
+      "IoU": 0.6676,
+      "HD95_mm": 4.4527,
+      "ASSD_mm": 1.7127,
+      "Precision": 0.7383,
+      "Sensitivity": 0.8805,
+      "Specificity": 0.998,
+      "Vol_rel_err_%": 21.1086
+    },
+    "WG": {
+      "Dice": 0.8332,
+      "IoU": 0.7161,
+      "HD95_mm": 4.6908,
+      "ASSD_mm": 1.7599,
+      "Precision": 0.8182,
+      "Sensitivity": 0.8629,
+      "Specificity": 0.9972,
+      "Vol_rel_err_%": 7.9875
+    }
+  },
+  "comparison_mean_dice": {
+    "original notebook": 0.4435,
+    "v2 raw": 0.7489,
+    "v2 + LCC": 0.7489,
+    "v2 + flip-TTA + LCC": 0.7525
+  }
+}

@@ -1,0 +1,76 @@
+ep   1 | loss 1.9400 | val loss 1.8248 | CG 0.0107 PZ 0.0319 mean 0.0213 |   0.2 min  * best
+ep   2 | loss 1.7549 | val loss 1.6623 | CG 0.0135 PZ 0.0705 mean 0.0420 |   0.3 min  * best
+ep   4 | loss 1.3901 | val loss 1.3093 | CG 0.0131 PZ 0.1779 mean 0.0955 |   0.6 min  * best
+ep   6 | loss 1.0118 | val loss 0.9456 | CG 0.0047 PZ 0.2588 mean 0.1317 |   0.8 min  * best
+ep   8 | loss 0.7790 | val loss 0.7899 | CG 0.0422 PZ 0.3179 mean 0.1800 |   1.1 min  * best
+ep  10 | loss 0.6833 | val loss 0.6822 | CG 0.1315 PZ 0.4833 mean 0.3074 |   1.4 min  * best
+ep  12 | loss 0.6254 | val loss 0.6169 | CG 0.3370 PZ 0.5321 mean 0.4346 |   1.6 min  * best
+ep  14 | loss 0.5517 | val loss 0.6211 | CG 0.2451 PZ 0.4844 mean 0.3647 |   1.9 min
+ep  16 | loss 0.5156 | val loss 0.5308 | CG 0.4469 PZ 0.6031 mean 0.5250 |   2.2 min  * best
+ep  18 | loss 0.4813 | val loss 0.5154 | CG 0.4095 PZ 0.5899 mean 0.4997 |   2.5 min
+ep  20 | loss 0.4643 | val loss 0.5357 | CG 0.3643 PZ 0.5485 mean 0.4564 |   2.7 min
+ep  22 | loss 0.4460 | val loss 0.4345 | CG 0.5174 PZ 0.6521 mean 0.5847 |   3.0 min  * best
+ep  24 | loss 0.3669 | val loss 0.4270 | CG 0.5143 PZ 0.6298 mean 0.5720 |   3.3 min
+ep  26 | loss 0.3509 | val loss 0.4063 | CG 0.5182 PZ 0.6349 mean 0.5765 |   3.6 min
+ep  28 | loss 0.3515 | val loss 0.3631 | CG 0.5406 PZ 0.7058 mean 0.6232 |   3.8 min  * best
+ep  30 | loss 0.3475 | val loss 0.3977 | CG 0.5053 PZ 0.6564 mean 0.5809 |   4.1 min
+ep  32 | loss 0.3319 | val loss 0.3908 | CG 0.4900 PZ 0.6526 mean 0.5713 |   4.4 min
+ep  34 | loss 0.3115 | val loss 0.3829 | CG 0.4927 PZ 0.6486 mean 0.5707 |   4.7 min
+ep  36 | loss 0.3071 | val loss 0.3216 | CG 0.5625 PZ 0.7381 mean 0.6503 |   5.0 min  * best
+ep  38 | loss 0.2956 | val loss 0.3443 | CG 0.5447 PZ 0.6777 mean 0.6112 |   5.3 min
+ep  40 | loss 0.3126 | val loss 0.3553 | CG 0.5518 PZ 0.6399 mean 0.5958 |   5.6 min
+ep  42 | loss 0.3260 | val loss 0.3346 | CG 0.5345 PZ 0.6904 mean 0.6124 |   5.9 min
+ep  44 | loss 0.2534 | val loss 0.3079 | CG 0.5530 PZ 0.7382 mean 0.6456 |   6.2 min
+ep  46 | loss 0.2568 | val loss 0.3725 | CG 0.4500 PZ 0.6089 mean 0.5294 |   6.4 min
+ep  48 | loss 0.2802 | val loss 0.3044 | CG 0.5407 PZ 0.7553 mean 0.6480 |   6.7 min
+ep  50 | loss 0.2406 | val loss 0.3410 | CG 0.5168 PZ 0.6525 mean 0.5847 |   7.0 min
+ep  52 | loss 0.2442 | val loss 0.3091 | CG 0.5648 PZ 0.7327 mean 0.6487 |   7.3 min
+ep  54 | loss 0.2359 | val loss 0.3745 | CG 0.4726 PZ 0.5888 mean 0.5307 |   7.6 min
+ep  56 | loss 0.2313 | val loss 0.3128 | CG 0.5343 PZ 0.6961 mean 0.6152 |   7.9 min
+ep  58 | loss 0.2029 | val loss 0.3006 | CG 0.5689 PZ 0.7119 mean 0.6404 |   8.2 min
+ep  60 | loss 0.2533 | val loss 0.2953 | CG 0.5851 PZ 0.7269 mean 0.6560 |   8.4 min  * best
+ep  62 | loss 0.2198 | val loss 0.3287 | CG 0.5523 PZ 0.6599 mean 0.6061 |   8.7 min
+ep  64 | loss 0.2015 | val loss 0.2999 | CG 0.5558 PZ 0.7178 mean 0.6368 |   9.0 min
+ep  66 | loss 0.2089 | val loss 0.3156 | CG 0.5307 PZ 0.6792 mean 0.6049 |   9.3 min
+ep  68 | loss 0.1837 | val loss 0.3069 | CG 0.5422 PZ 0.6919 mean 0.6170 |   9.6 min
+ep  70 | loss 0.1852 | val loss 0.2890 | CG 0.5636 PZ 0.7289 mean 0.6462 |   9.9 min
+ep  72 | loss 0.1712 | val loss 0.3048 | CG 0.5524 PZ 0.7021 mean 0.6273 |  10.2 min
+ep  74 | loss 0.1989 | val loss 0.3230 | CG 0.5457 PZ 0.6584 mean 0.6021 |  10.5 min
+ep  76 | loss 0.1627 | val loss 0.3028 | CG 0.5642 PZ 0.6965 mean 0.6303 |  10.8 min
+ep  78 | loss 0.2013 | val loss 0.3237 | CG 0.5538 PZ 0.6555 mean 0.6046 |  11.1 min
+ep  80 | loss 0.1582 | val loss 0.3061 | CG 0.5605 PZ 0.6780 mean 0.6192 |  11.4 min
+ep  82 | loss 0.1710 | val loss 0.3238 | CG 0.5419 PZ 0.6468 mean 0.5943 |  11.6 min
+ep  84 | loss 0.1981 | val loss 0.3128 | CG 0.5590 PZ 0.6667 mean 0.6128 |  11.9 min
+ep  86 | loss 0.1746 | val loss 0.3011 | CG 0.5703 PZ 0.6888 mean 0.6295 |  12.2 min
+ep  88 | loss 0.1684 | val loss 0.3099 | CG 0.5569 PZ 0.6893 mean 0.6231 |  12.5 min
+ep  90 | loss 0.1745 | val loss 0.2858 | CG 0.5605 PZ 0.7442 mean 0.6523 |  12.8 min
+ep  92 | loss 0.1667 | val loss 0.3021 | CG 0.5539 PZ 0.7057 mean 0.6298 |  13.1 min
+ep  94 | loss 0.1735 | val loss 0.2979 | CG 0.5516 PZ 0.7196 mean 0.6356 |  13.4 min
+ep  96 | loss 0.1692 | val loss 0.3275 | CG 0.5355 PZ 0.6529 mean 0.5942 |  13.7 min
+ep  98 | loss 0.1700 | val loss 0.3029 | CG 0.5743 PZ 0.6945 mean 0.6344 |  13.9 min
+ep 100 | loss 0.1736 | val loss 0.2981 | CG 0.5602 PZ 0.7121 mean 0.6362 |  14.2 min
+ep 102 | loss 0.1471 | val loss 0.2906 | CG 0.5739 PZ 0.7155 mean 0.6447 |  14.5 min
+ep 104 | loss 0.1521 | val loss 0.2835 | CG 0.5675 PZ 0.7464 mean 0.6569 |  14.8 min  * best
+ep 106 | loss 0.1583 | val loss 0.2873 | CG 0.5666 PZ 0.7302 mean 0.6484 |  15.1 min
+ep 108 | loss 0.1290 | val loss 0.2787 | CG 0.5773 PZ 0.7483 mean 0.6628 |  15.4 min  * best
+ep 110 | loss 0.1352 | val loss 0.2935 | CG 0.5705 PZ 0.7189 mean 0.6447 |  15.7 min
+ep 112 | loss 0.1469 | val loss 0.3077 | CG 0.5647 PZ 0.6829 mean 0.6238 |  16.0 min
+ep 114 | loss 0.1511 | val loss 0.3023 | CG 0.5635 PZ 0.6983 mean 0.6309 |  16.2 min
+ep 116 | loss 0.1731 | val loss 0.2987 | CG 0.5608 PZ 0.7110 mean 0.6359 |  16.5 min
+ep 118 | loss 0.1295 | val loss 0.2971 | CG 0.5617 PZ 0.7109 mean 0.6363 |  16.8 min
+ep 120 | loss 0.1283 | val loss 0.3117 | CG 0.5491 PZ 0.6950 mean 0.6221 |  17.1 min
+ep 122 | loss 0.1372 | val loss 0.3024 | CG 0.5512 PZ 0.7122 mean 0.6317 |  17.4 min
+ep 124 | loss 0.1206 | val loss 0.3002 | CG 0.5554 PZ 0.7149 mean 0.6351 |  17.7 min
+ep 126 | loss 0.1337 | val loss 0.3102 | CG 0.5455 PZ 0.7005 mean 0.6230 |  18.0 min
+ep 128 | loss 0.1199 | val loss 0.3078 | CG 0.5450 PZ 0.7067 mean 0.6259 |  18.3 min
+ep 130 | loss 0.1148 | val loss 0.3136 | CG 0.5397 PZ 0.6942 mean 0.6169 |  18.6 min
+ep 132 | loss 0.1530 | val loss 0.3082 | CG 0.5474 PZ 0.7010 mean 0.6242 |  18.9 min
+ep 134 | loss 0.1264 | val loss 0.3116 | CG 0.5453 PZ 0.6953 mean 0.6203 |  19.2 min
+ep 136 | loss 0.1370 | val loss 0.3094 | CG 0.5470 PZ 0.6994 mean 0.6232 |  19.4 min
+ep 138 | loss 0.1344 | val loss 0.3166 | CG 0.5380 PZ 0.6886 mean 0.6133 |  19.8 min
+ep 140 | loss 0.1312 | val loss 0.3056 | CG 0.5474 PZ 0.7077 mean 0.6275 |  20.0 min
+ep 142 | loss 0.1241 | val loss 0.3062 | CG 0.5506 PZ 0.7041 mean 0.6273 |  20.3 min
+ep 144 | loss 0.1518 | val loss 0.3112 | CG 0.5448 PZ 0.6977 mean 0.6212 |  20.6 min
+ep 146 | loss 0.1312 | val loss 0.3066 | CG 0.5473 PZ 0.7064 mean 0.6269 |  20.9 min
+ep 148 | loss 0.1154 | val loss 0.3089 | CG 0.5451 PZ 0.7039 mean 0.6245 |  21.2 min
+ep 150 | loss 0.1549 | val loss 0.3103 | CG 0.5452 PZ 0.7007 mean 0.6229 |  21.5 min
